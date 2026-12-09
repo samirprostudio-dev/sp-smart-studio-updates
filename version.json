@@ -1,10 +1,14 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/sp-smart-studio-updates/SPSmartStudio.apk",
-  "version": "1.1",
-  "versionCode": 2,
+  "version": "1.2",
+  "versionCode": 3,
   "changelog": [
-    "New glossy sky-blue SP launcher icon",
-    "Install fix: clean .apk filename so the phone recognises it as an installable package",
-    "Same design, sections, 12 nav styles and 12 themes as the web app"
+    "Aqua Glass SP launcher icon (new default app icon)",
+    "App Icon setting — pick Sky Blue, Dark Gold, Pink-Gold or Aqua Glass in Settings",
+    "Key Sync Import — admin key-sync file import in Settings, so admin-created keys activate in the app",
+    "Video player freeze fix — fullscreen, rotation and controls no longer hang",
+    "CV Maker fix — saved PDF now matches the preview, photo included",
+    "API Settings restored — Gemini, OpenAI, Leonardo AI and Remove.bg with on/off toggles",
+    "Files Row-view fix — file names no longer break into vertical letters"
   ]
 }
