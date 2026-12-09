@@ -1,10 +1,11 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/sp-smart-studio-updates/SPSmartStudio.apk",
-  "version": "1.4",
-  "versionCode": 5,
+  "version": "1.5",
+  "versionCode": 6,
   "changelog": [
-    "App version now shows inside the app (Settings → App version)",
-    "Manual 'Check for update' button — shows the update popup or 'you are on the latest version'",
-    "Real version name from the app itself, never guessed from the version code"
+    "Owner login with email + password at the gate and in Settings → Owner account (change password there)",
+    "Photo jobs now keep their work if the app closes — Passport, AI Enhance, Join Photo, Bulk Enhance, Resize & Compress with real progress, Retry, preview before download and history",
+    "Receipt button on Dashboard pending jobs to print the customer's bill/token",
+    "Quick sale can add a new customer inline"
   ]
 }
