@@ -1,11 +1,10 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/sp-smart-studio-updates/SPSmartStudio.apk",
-  "version": "1.3",
-  "versionCode": 4,
+  "version": "1.4",
+  "versionCode": 5,
   "changelog": [
-    "Screen fits the phone: header clears the status bar and notch (safe-area fix)",
-    "Tool card titles show in full — no more cut-off names",
-    "Dashboard Quick sale card for walk-in sales in seconds",
-    "All video tools now keep their own separate job lists and history"
+    "App version now shows inside the app (Settings → App version)",
+    "Manual 'Check for update' button — shows the update popup or 'you are on the latest version'",
+    "Real version name from the app itself, never guessed from the version code"
   ]
 }
