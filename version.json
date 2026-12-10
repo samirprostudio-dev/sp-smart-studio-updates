@@ -1,13 +1,13 @@
 {
   "apkUrl": "https://samirprostudio-dev.github.io/sp-smart-studio-updates/SPSmartStudio.apk",
-  "version": "1.6",
-  "versionCode": 7,
+  "version": "1.7",
+  "versionCode": 8,
   "changelog": [
-    "Leonardo upload fix: big photos are shrunk before upload, and a failed upload now shows the real reason instead of a generic message",
-    "Passport: Bangladesh 35x45mm default + Custom size, print-safe A4 sheet (6mm margin, cut guides, Download PDF), session saved when you leave and come back, sample-photo confirm, pixel nudge, reprint a customer's saved sheet in one tap, iPhone HEIC guard",
-    "AI Enhance: Remove.bg preset background colours work, jobs stick to the provider they started on, real Cancel stops the provider request, Undo background change",
-    "Files: total storage used, filter by source, select and delete several files at once",
-    "Accounts: expense categories (Rent, Electricity, Paper & Ink, Transport, Staff, Equipment, Other) with monthly report grouped by category",
-    "Settings: each API key card saves only its own key; owner password can be reset with the PIN if forgotten"
+    "Union Parishad certificates: citizenship / nationality / character certificate, birth-registration draft helper and EPI child vaccination card helper",
+    "Accounts: editing a sale no longer erases what the customer already paid, and the Record payment sheet no longer carries one customer's amount into another's",
+    "Every payment is now logged with amount, method and date, and backups and the ledger CSV keep the full payment history",
+    "Shop totals now count every sale, due and file — not just the newest few hundred",
+    "WhatsApp ready now messages the customer's number, never the shop's own number for walk-in sales",
+    "A locked passport photo stays locked when you reopen it"
   ]
 }
