@@ -1,13 +1,1 @@
-{
-  "apkUrl": "https://samirprostudio-dev.github.io/sp-smart-studio-updates/SPSmartStudio.apk",
-  "version": "1.7",
-  "versionCode": 8,
-  "changelog": [
-    "Union Parishad certificates: citizenship / nationality / character certificate, birth-registration draft helper and EPI child vaccination card helper",
-    "Accounts: editing a sale no longer erases what the customer already paid, and the Record payment sheet no longer carries one customer's amount into another's",
-    "Every payment is now logged with amount, method and date, and backups and the ledger CSV keep the full payment history",
-    "Shop totals now count every sale, due and file — not just the newest few hundred",
-    "WhatsApp ready now messages the customer's number, never the shop's own number for walk-in sales",
-    "A locked passport photo stays locked when you reopen it"
-  ]
-}
+{"apkUrl":"https://samirprostudio-dev.github.io/sp-smart-studio-updates/SPSmartStudio.apk","changelog":["Tools library with 54 tools: visiting card, banner/poster, leaflet, job poster, question paper, CV, notice, application letter, admission form, rubber stamp, delivery challan, salary slip, warranty card, rent receipt and more print makers, all bilingual with print/PDF and WhatsApp copy","New calculators and helpers: installment (kisti), profit & discount, GPA, print size & DPI, printing cost, age, land measurement, amount in words, plus online application photo & signature resize (300x300 / 300x80 with KB limit)","Shop management: inventory stock with low-stock and expiry warnings, purchases and supplier dues, bookings diary, quotations, day-close cash reconciliation, recurring bills and wallet balances by payment method","Accounts and customers: permanent invoice numbers, counter bill, customer statements and history, due ageing, duplicate-phone warning, delivery dates, collections by method and one-box global search","Files and photo fixes: duplicate-save protection, faster filtered file lists, HEIC photo guidance, and premium-key/config sync fixes with a Bangla premium gate","Settings now shows the correct app version (v1.8) for the update check"],"version":"1.8","versionCode":9}
